@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Raksha Bandhan Greeting</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <audio id="bgMusic" src="rakhi_theme.mp3" autoplay loop></audio>
+
+  <div class="card">
+    <img src="./image/image.png" alt="Rakhi" class="rakhi" />
+    <h1 class="greeting" id="greetingText">Happy Raksha Bandhan!</h1>
+    <p class="message">Celebrating the bond of love and protection 💖</p>
+    <button onclick="showWishes()">Show Wishes</button>
+    <div id="wishes" class="wishes"></div>
+    <canvas id="confetti"></canvas>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
